@@ -4,7 +4,7 @@
 }
 .background1{
     width: 100%;
-    height: 1000px;
+    height: 900px;
     background-color:#0F2A3A;
 }
 .pheader{
@@ -36,11 +36,262 @@
     margin: auto;
     margin-top: 20px;
     color: rgba(255, 255, 255, 0.547);
+    margin-bottom: 100px;
 }
 .imgmenu{
     display: none;
 }
+.sec2{
+    width: 90%;
+    height: 270px;
+    margin: auto;
+    background-image: url(./images/Rectangle\ 7.png);
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    justify-content: center;
+    
+}
+.btnaksiya{
+    width: 77px;
+    height: 41px;
+    background-color: #ffffff03;
+    color: white;
+    border-radius: 40px;
+    border: 1px solid white;
+}
+.btn10okt{
+    width: 238px;
+    height: 41px;
+    background-color: #ffffff03;
+    color: white;
+    border-radius: 40px;
+    border: 1px solid white;
+}
+.divbtn2xsec2{
+    display: flex;
+    gap: 15px;
+}
+.puteplenie{
+    font-weight: 700;
+    font-size: 40px;
+    color: white;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+.btnorder{
+    width: 318px;
+    height: 48px;
+    background-color: #E53624;
+    color: white;
+    border-radius: 40px;
+    border: none;
+    font-size: 18px;
+    margin-top: 20px;
+}
+.pskidka{
+    font-size: 18px;
+    font-weight: 400;
+    color: #FFFFFF;
+    width: 225px;
+}
+.emptydiv{
+    width: 300px;
+    height: 300px;
+}
+.puslugu{
+    font-size: 56px;
+    font-weight: 700;
+    color: #FFFFFF;
+    width: 40%;
+    margin: auto;
+    margin-top: 100px;
+    text-transform: uppercase;
+}
+.premo3x{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+    gap: 10%;
+}
+.premont{
+    font-size: 32px;
+    color: #FFFFFF;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.pkompleks{
+    font-size: 14px;
+    color: Gray;
+    width: 300px;
+    margin-top: 10px;
+}
+.sec4{
+    width: 80%;
+    height: 420px;
+    margin: auto;
+    margin-top: 100px; 
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px; 
+}
+.out{
+    background-image: url(./images/pexels-anna-shvets-3987142\ 1.png);
+    width: 24%;
+    height: 200px;
+}
+.out1{
+    background-image: url(./images/pexels-anna-shvets-3987142\ 1\ \(2\).png);
+    width: 24%;
+    height: 200px;
+}
+.out2{
+    background-image: url(./images/pexels-anna-shvets-3987142\ 1\ \(3\).png);
+    width: 24%;
+    height: 200px;
+}
+.out3{
+    background-image: url(./images/pexels-anna-shvets-3987142\ 1\ \(4\).png);
+    width: 24%;
+    height: 200px;
+}
+.out4{
+    background-image: url(./images/pexels-anna-shvets-3987142\ 1\ \(5\).png);
+    width: 24%;
+    height: 200px;
+}
+.out5{
+    background-image: url(./images/pexels-anna-shvets-3987142\ 1\ \(8\).png);
+    width: 24%;
+    height: 200px;
+}
+.out6{
+    background-image: url(./images/pexels-anna-shvets-3987142\ 1\ \(9\).png);
+    width: 24%;
+    height: 200px;
+}
+.out7{
+    background-image: url(./images/pexels-anna-shvets-3987142\ 1\ \(10\).png);
+    width: 24%;
+    height: 200px;
+}
+.puslug{
+    font-size: 44px;
+    font-weight: 700;
+    color: #191A1A;
+    text-transform: uppercase;
+    margin-left: 150px;
+    margin-top: 100px;
+}
+
+
+.btnout{
+    width: 126px;
+    height: 41px;
+    background-color: #ffffff08;
+    border:1px solid white ;
+    border-radius: 20px;
+    color: white;
+    margin-top: 20px;
+    margin-left: 10px;
+}
 @media (max-width:510px) {
+    .sec4{
+        margin-top: 50px;
+    }
+    .puslug{
+        margin-left: 30px;
+    }
+    .out1{
+        display: none;
+    }
+     .out{
+     width: 95%;
+    }
+    .out1{
+        display: none;
+    }
+    .out2{
+        display: none;
+    }
+    .out3{
+        display: none;
+    }
+    .out4{
+        display: none;
+    }
+    .out5{
+        display: none;
+    }
+    .out6{
+        display: none;
+    }
+    .out7{
+        display: none;
+    }
+    .out8{
+        display: none;
+    }
+    .out9{
+        display: none;
+    }
+    .out10{
+        display: none;
+    }
+    .premo3x{
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .puslugu{
+        width: 80%;
+        font-size: 40px;
+        text-align: center;
+    }
+    .background1{
+        height: 1000px;
+    }
+    .hrheader{
+        margin-bottom: 20px;
+    }
+    .divaks{
+        margin-left: 20px;
+    }
+    .pskidka{
+        font-size: 12px;
+        font-weight: 400;
+        margin-left: 20px;
+  
+    }
+    .btnorder{
+        margin-top: 5px;
+    }
+    .puteplenie{
+        font-size: 24px;
+        font-weight: 700;
+        width: 90%;
+        margin-top: 10px;
+    }
+    .btnaksiya{
+        width: 59px;
+        height: 33px;
+    }
+    .btn10okt{
+        width: 167px;
+        height: 33px;
+    }
+    .sec2{
+        flex-direction: column;
+        background-image: url(./images/Rectangle\ 7\ \(1\).png);
+        width: 95%;
+        height: 180px;
+        justify-content: center;
+        align-items: start;
+        gap: 5px;
+    }
+    .emptydiv{
+        display: none;
+    }
     .sec1header{
         justify-content: space-evenly;
         gap: 50%;
