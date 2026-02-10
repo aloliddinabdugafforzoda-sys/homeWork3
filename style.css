@@ -195,6 +195,31 @@
     margin-top: 20px;
     margin-left: 10px;
 }
+.sec5{
+    width: 100%;
+    height: 900px;
+}
+.podno{
+    font-size: 14px;
+    color: #ffffff4a;
+    width: 320px;
+    text-align: center;
+}
+.pkatolog{
+    text-align: center;
+    color: white;
+    font-size: 38px;
+    text-transform: uppercase;
+}
+.divKat{
+    width: 55%;
+    height: 50%;
+    background-color: #476178;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
 @media (max-width:510px) {
     .sec4{
         margin-top: 50px;
